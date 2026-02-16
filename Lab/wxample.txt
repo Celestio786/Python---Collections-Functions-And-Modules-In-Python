@@ -1,0 +1,3 @@
+Hello, this is a example text file.
+This file is not even 1 byte.
+This file is blah blah blah
